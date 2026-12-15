@@ -7,13 +7,14 @@
 
 ### Temas para proyectos, memorias y tesis
 
-2026-2
-1. Análisis experimental de vibraciones y emisión acústica en transmisión por engranajes para distintos tipos y tamaños de fallas.
-2. Análisis experimental de vibraciones y emisión acústica en rodamientos para distintos tipos de fallas.
-3. Evaluación de aflojamiento en arreglo de uniones apernadas sometidas a carga cíclica mediante emisiones acústicas y termografía.
-4. Medición de ultrasonido aerotransportado usando transductores de bajo costo para evaluación de fricción.
-5. Desarrollo de módulos de medición inalámbrica de variables físicas basados en ESP32.
-6. (No disponible) Integración multimodal de imágenes RGB y emisiones acústicas para la evaluación automatizada de defectos estructurales en metales mediante redes neuronales profundas.
+2027-1
+1. (No disponible) Metodología para el análisis de órdenes sin tacómetro en el monitoreo de condición de engranajes
+2. (No disponible) Medición de vibraciones mediante cámara de alta velocidad aplicada al diagnóstico de rodamientos
+3. Estimación de la granulometría de partículas al interior de tambor rotatorio usando ultrasonido aerotransportado y aprendizaje supervisado
+4. Influencia de la temperatura en la medición de espesores por ultrasonido de tuberías de material polietileno
+5. Identificación del aflojamiento en arreglo de uniones apernadas sometidas a carga cíclica mediante aprendizaje profundo supervisado
+6. Monitoreo de salud estructural utilizando redes neuronales físicamente informadas entrenadas bajo condiciones sanas
+7. Transferencia de aprendizaje para el diagnóstico de fallas en máquinas rotatorias mediante vibraciones
 
 Para mayor detalle revisar el sitio web: [Temas](https://github.com/fleaman-udec/pim-memorias/)
 
