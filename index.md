@@ -65,10 +65,13 @@ Para mayor detalle revisar el sitio web: [Temas](https://github.com/fleaman-udec
 
 <!--  Análisis de emisiones acústicas en componentes impresos en plástico PLA -->
 <!--  Implementación de sistema de medición de ultrasonido de bajo costo -->
-<!--  Para mayor detalle revisar el sitio web: [Temas](https://github.com/fleaman-udec/pim-memorias/) -->
-
-
+<!--  Para mayor detalle revisar el sitio web: [Temas](https://github.com/fleaman-udec/pim-memorias/) 
 Trabajos pasados se pueden obtener desde: [Repositorio](https://udeconce-my.sharepoint.com/:f:/g/personal/fleaman_udec_cl/EqB8mE9gdwhJqw5OrFs9bD0BICtxwJLkEauwmsIKpief9g?e=sfA7pT)
+
+
+-->
+
+
 
 
 ### Docencia en asignaturas
